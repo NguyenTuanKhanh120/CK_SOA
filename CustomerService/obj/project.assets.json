@@ -5335,23 +5335,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\tripv\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "C:\\Users\\nguye\\.nuget\\packages\\": {},
+    "D:\\APP_HocTap\\VisualStudio\\SDK\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Ky 1 Nam 4\\Kiến trúc SOA\\CK_SOA\\QL_NhaThuoc\\QL_NhaThuoc\\CustomerService\\CustomerService.csproj",
+      "projectUniqueName": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\CustomerService\\CustomerService.csproj",
       "projectName": "CustomerService",
-      "projectPath": "D:\\Ky 1 Nam 4\\Kiến trúc SOA\\CK_SOA\\QL_NhaThuoc\\QL_NhaThuoc\\CustomerService\\CustomerService.csproj",
-      "packagesPath": "C:\\Users\\tripv\\.nuget\\packages\\",
-      "outputPath": "D:\\Ky 1 Nam 4\\Kiến trúc SOA\\CK_SOA\\QL_NhaThuoc\\QL_NhaThuoc\\CustomerService\\obj\\",
+      "projectPath": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\CustomerService\\CustomerService.csproj",
+      "packagesPath": "C:\\Users\\nguye\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\CustomerService\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        "D:\\APP_HocTap\\VisualStudio\\SDK\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\tripv\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\nguye\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -5366,8 +5366,8 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "D:\\Ky 1 Nam 4\\Kiến trúc SOA\\CK_SOA\\QL_NhaThuoc\\QL_NhaThuoc\\Shared\\Shared.csproj": {
-              "projectPath": "D:\\Ky 1 Nam 4\\Kiến trúc SOA\\CK_SOA\\QL_NhaThuoc\\QL_NhaThuoc\\Shared\\Shared.csproj"
+            "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\Shared\\Shared.csproj": {
+              "projectPath": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\Shared\\Shared.csproj"
             }
           }
         }
@@ -5382,7 +5382,7 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "9.0.300"
+      "SdkAnalysisLevel": "9.0.200"
     },
     "frameworks": {
       "net8.0": {
@@ -5430,7 +5430,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.307/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.200/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

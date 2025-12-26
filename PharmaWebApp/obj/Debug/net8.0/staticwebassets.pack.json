@@ -1,0 +1,333 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\PharmaWebApp.bundle.scp.css",
+      "PackagePath": "staticwebassets\\PharmaWebApp.ypixf59z9l.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\images\\drugs\\002bc0b6-4360-4a0c-901f-6031fb66a5a3.jpg",
+      "PackagePath": "staticwebassets\\images\\drugs\\002bc0b6-4360-4a0c-901f-6031fb66a5a3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\images\\drugs\\2dc71a5d-3bce-4997-88f4-3848ddee1aed.jpg",
+      "PackagePath": "staticwebassets\\images\\drugs\\2dc71a5d-3bce-4997-88f4-3848ddee1aed.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\images\\drugs\\4de5850c-d6a4-48f0-b9c4-b83c43806b5c.jpg",
+      "PackagePath": "staticwebassets\\images\\drugs\\4de5850c-d6a4-48f0-b9c4-b83c43806b5c.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\images\\drugs\\5d1d4689-aaf9-4a20-a6a1-b65592435a9b.jpg",
+      "PackagePath": "staticwebassets\\images\\drugs\\5d1d4689-aaf9-4a20-a6a1-b65592435a9b.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\images\\drugs\\64248603-0d96-43b7-83bf-665b3dd1bab7.jpg",
+      "PackagePath": "staticwebassets\\images\\drugs\\64248603-0d96-43b7-83bf-665b3dd1bab7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\images\\drugs\\6b4dc0d9-8531-45e9-ae9c-80d338385ac1.jpg",
+      "PackagePath": "staticwebassets\\images\\drugs\\6b4dc0d9-8531-45e9-ae9c-80d338385ac1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\images\\drugs\\7859d997-7811-43bf-a6df-5b0ad4113203.jpg",
+      "PackagePath": "staticwebassets\\images\\drugs\\7859d997-7811-43bf-a6df-5b0ad4113203.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\images\\drugs\\856f038e-338c-48ad-97ce-f2704e8ccd14.jpg",
+      "PackagePath": "staticwebassets\\images\\drugs\\856f038e-338c-48ad-97ce-f2704e8ccd14.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\images\\drugs\\b348c252-c916-4c68-ad93-b503b7326de3.jpg",
+      "PackagePath": "staticwebassets\\images\\drugs\\b348c252-c916-4c68-ad93-b503b7326de3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\images\\drugs\\b59443d5-e7a3-4a06-820d-8f762828b0f0.png",
+      "PackagePath": "staticwebassets\\images\\drugs\\b59443d5-e7a3-4a06-820d-8f762828b0f0.png"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\images\\drugs\\c6734ed3-1cd9-4f93-bee2-ad0a820cc4f7.jpg",
+      "PackagePath": "staticwebassets\\images\\drugs\\c6734ed3-1cd9-4f93-bee2-ad0a820cc4f7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\images\\drugs\\cd105985-6b19-4032-9527-722e61d0d196.jpg",
+      "PackagePath": "staticwebassets\\images\\drugs\\cd105985-6b19-4032-9527-722e61d0d196.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\images\\drugs\\fe776352-d4a0-450e-913e-a15978b44af0.jpg",
+      "PackagePath": "staticwebassets\\images\\drugs\\fe776352-d4a0-450e-913e-a15978b44af0.jpg"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\js\\category-refresh.js",
+      "PackagePath": "staticwebassets\\js\\category-refresh.js"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\js\\currency-format.js",
+      "PackagePath": "staticwebassets\\js\\currency-format.js"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\js\\simple-currency.js",
+      "PackagePath": "staticwebassets\\js\\simple-currency.js"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\nguye\\OneDrive\\Desktop\\ASP_SOA\\CK_SOA_QLNhaThuoc\\PharmaWebApp\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.PharmaWebApp.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.PharmaWebApp.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.PharmaWebApp.props",
+      "PackagePath": "build\\PharmaWebApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.PharmaWebApp.props",
+      "PackagePath": "buildMultiTargeting\\PharmaWebApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.PharmaWebApp.props",
+      "PackagePath": "buildTransitive\\PharmaWebApp.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

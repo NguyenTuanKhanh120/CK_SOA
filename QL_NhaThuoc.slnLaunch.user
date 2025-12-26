@@ -12,11 +12,11 @@
       },
       {
         "Path": "PharmaWebApp\\PharmaWebApp.csproj",
-        "Action": "Start"
+        "Action": "StartWithoutDebugging"
       },
       {
         "Path": "ServiceRegistry\\ServiceRegistry.csproj",
-        "Action": "Start"
+        "Action": "StartWithoutDebugging"
       },
       {
         "Path": "CustomerService\\CustomerService.csproj",
